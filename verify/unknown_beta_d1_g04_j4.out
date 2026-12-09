@@ -1,0 +1,8 @@
+n=2048 jmin=4 J=509 kappa=1.588; basis grid 61 pts in 167s; true mu=[0.63661977 0.45135636]
+500 reps in 2s
+mu1  known beta  : mean 0.4592 (true 0.4514)  MC sd 1.2218  predicted 1.0724
+mu1  unknown beta: mean 6.7225                    MC sd 47.1604  predicted 3.3071
+sd ratio unknown/known for mu1: MC 38.600  predicted 3.084
+nu_hat: mean 0.4134 (true 0.5)  MC sd 0.1450  predicted 0.0930  | at grid edge: 0.076
+robust sd (IQR/1.349): mu1 known 1.3283  mu1 unknown 1.0350  nu_hat 0.1763 | median nu_hat 0.4175 median mu1 unknown 0.5817
+mu1 unknown: skew +7.27 KS p=0.000

@@ -1,0 +1,3 @@
+m=32 nfreq=65988 basis grid in 0s
+m=32 alpha^2= 16.0 | known nu: mean  14.46 sd  16.69 | unknown nu: mean  13.19 sd  29.80 skew -1.02 SW p=0.00 | corr 0.600 | nu_hat mean 0.5004 sd 0.0255 edge 0.000 | n=100 | 14.38s/rep
+m=32 alpha^2= 64.0 | known nu: mean  63.59 sd  12.49 | unknown nu: mean  58.96 sd  19.48 skew -0.55 SW p=0.06 | corr 0.457 | nu_hat mean 0.4949 sd 0.0242 edge 0.000 | n=100 | 14.47s/rep

@@ -1,0 +1,3 @@
+nu=0.5 beta=2.5 alpha_b=6.0 phi=1.0 K0=2.0 taper eps=0.2 prewhitening Laplacian^1; alphas 4 and 8 (same phi)
+m= 16 alpha^2=  16.0 nfreq=   3944 kappa=7.611 min-eig=-2.0e-04 | exact E[a2^]=  12.13 | MC mean    8.72 (se 1.58) sd  31.53 asym sd  28.88 ref sd  33.21 | skew -0.59 exkurt +0.31 SW p=0.00 | 0.57s/rep
+m= 16 alpha^2=  64.0 nfreq=   3944 kappa=7.611 min-eig=+9.4e-05 | exact E[a2^]=  59.12 | MC mean   57.95 (se 0.91) sd  18.13 asym sd  25.47 ref sd  21.62 | skew -0.35 exkurt +0.17 SW p=0.01 | 0.59s/rep

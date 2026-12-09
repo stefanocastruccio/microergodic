@@ -1,0 +1,8 @@
+m= 16 alpha^2= 16.0 n=400 | MC sd  31.53  mean plug-in sd  35.00 (median  33.62) | coverage 90%: 0.945  95%: 0.973
+m= 16 alpha^2= 64.0 n=400 | MC sd  18.13  mean plug-in sd  22.43 (median  21.82) | coverage 90%: 0.970  95%: 0.985
+m= 24 alpha^2= 16.0 n=300 | MC sd  19.86  mean plug-in sd  21.80 (median  21.49) | coverage 90%: 0.947  95%: 0.983
+m= 24 alpha^2= 64.0 n=300 | MC sd  13.99  mean plug-in sd  16.18 (median  16.12) | coverage 90%: 0.943  95%: 0.973
+m= 32 alpha^2= 16.0 n=150 | MC sd  17.34  mean plug-in sd  18.07 (median  18.08) | coverage 90%: 0.927  95%: 0.953
+m= 32 alpha^2= 64.0 n=150 | MC sd  12.73  mean plug-in sd  13.81 (median  13.80) | coverage 90%: 0.947  95%: 0.967
+m= 40 alpha^2= 16.0 n=100 | MC sd  15.57  mean plug-in sd  15.62 (median  15.58) | coverage 90%: 0.900  95%: 0.950
+m= 40 alpha^2= 64.0 n=100 | MC sd  11.69  mean plug-in sd  12.59 (median  12.56) | coverage 90%: 0.940  95%: 0.980

@@ -1,0 +1,15 @@
+m=24 nfreq=21124 basis grid in 0s
+m=24 alpha^2= 16.0 known   : predicted sd(alpha^2) =   19.38
+m=24 alpha^2= 16.0 unknown : predicted sd(alpha^2) =   44.46
+m=24 alpha^2= 64.0 known   : predicted sd(alpha^2) =   18.27
+m=24 alpha^2= 64.0 unknown : predicted sd(alpha^2) =   33.03
+
+N (=2 pi jmax)  corr(|k|^-2, log|k| | const)  variance inflation of mu1 = 1/(1-corr^2)
+          50   -0.920   6.53
+         101   -0.820   3.05
+         201   -0.715   2.04
+         402   -0.627   1.65
+         804   -0.560   1.46
+        6434   -0.437   1.24
+       62832   -0.365   1.15
+     6283185   -0.287   1.09

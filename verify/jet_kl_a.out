@@ -1,0 +1,7 @@
+(a) d=1 Matern mixture, nu1=0.5, w=0.3, alpha=2
+ nu2=0.6 (gamma=0.20): KL 0.9088 1.4215 2.2170 3.4483 5.3502 8.2817
+   increments 0.5127 0.7954 1.2314 1.9019 2.9315 | local log-log slope 0.65 0.64 0.64 0.63 0.63 | prediction: slope -> 0.60
+ nu2=0.75 (gamma=0.50): KL 0.2357 0.2685 0.3019 0.3357 0.3697 0.4040
+   increments 0.0329 0.0334 0.0338 0.0340 0.0343 | local log-log slope 0.19 0.17 0.15 0.14 0.13 | prediction: log n (constant increments)
+ nu2=1.0 (gamma=1.00): KL 0.0991 0.0995 0.0998 0.0999 0.0999 0.1000
+   increments 0.0005 0.0002 0.0001 0.0001 0.0000 | local log-log slope 0.01 0.00 0.00 0.00 0.00 | prediction: bounded

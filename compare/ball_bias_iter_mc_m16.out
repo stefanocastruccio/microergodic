@@ -1,0 +1,3 @@
+m=16 nfreq=3944 basis grid in 10s
+m=16 alpha^2= 16.0 | one-step (alpha_b^2=36): mean  12.37 (se 1.63) sd  28.31 | iterated: mean  19.70 (se 1.17) sd  20.32 skew +0.38
+m=16 alpha^2= 64.0 | one-step (alpha_b^2=36): mean  59.42 (se 1.03) sd  17.87 | iterated: mean  68.36 (se 1.53) sd  26.48 skew +0.40

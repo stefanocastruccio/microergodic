@@ -1,0 +1,16 @@
+name = "GaussianLean"
+defaultTargets = ["GaussianLean", "Microergodic"]
+# Silences Lake's "imports `Mathlib` ... designed for use with the module system" warning; without it the
+# warning is replayed along every import path and the build traces of the deeper modules grow to hundreds of MB.
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "master"
+
+[[lean_lib]]
+name = "GaussianLean"
+
+[[lean_lib]]
+name = "Microergodic"

@@ -1,0 +1,4 @@
+d=2 nu=0.5 alpha=4.0 (truth) alpha_b=6.0 phi=1.0
+m= 16 n=  256 nfreq=    60 kappa=2.76 | ours: mean 1.0473 sd 0.2183 (asym 0.2144) skew +0.43 | MLE(alpha fixed): mean 1.0578 sd 0.0926 (asym 0.0884) | sd ratio ours/MLE 2.36 | 0.001s/rep
+m= 32 n= 1024 nfreq=   250 kappa=2.82 | ours: mean 1.0217 sd 0.1038 (asym 0.1062) skew +0.27 | MLE(alpha fixed): mean 1.0205 sd 0.0447 (asym 0.0442) | sd ratio ours/MLE 2.32 | 0.032s/rep
+m= 48 n= 2304 nfreq=   572 kappa=2.82 | ours: mean 1.0078 sd 0.0708 (asym 0.0702) skew +0.19 | MLE(alpha fixed): mean 1.0081 sd 0.0297 (asym 0.0295) | sd ratio ours/MLE 2.38 | 0.165s/rep

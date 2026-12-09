@@ -1,0 +1,4 @@
+nu2=0.75 gamma=0.5 (d/2=0.5)  true mu = [2.         1.21218305]
+ n=  512 J= 128 | mu1: exact bias -1.2869, exact sd 1.8678, asymptotic sd 2.1957, refined sd 2.0468, limit sd 1.6380, MC sd 1.8872 | standardized: skew +1.033 exkurt +2.540 SW p=0.000 | bias/sd -0.689 | mu0 sd 2.91e-01
+ n= 2048 J= 512 | mu1: exact bias -1.0625, exact sd 1.7079, asymptotic sd 1.9317, refined sd 1.8463, limit sd 1.5208, MC sd 1.6561 | standardized: skew +0.556 exkurt +0.384 SW p=0.000 | bias/sd -0.622 | mu0 sd 1.38e-01
+ n= 8192 J=2048 | mu1: exact bias -0.8950, exact sd 1.5883, asymptotic sd 1.7460, refined sd 1.6964, limit sd 1.4256, MC sd 1.6152 | standardized: skew +0.625 exkurt +0.543 SW p=0.000 | bias/sd -0.564 | mu0 sd 6.66e-02

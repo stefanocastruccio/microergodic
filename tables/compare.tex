@@ -1,0 +1,18 @@
+\begin{tabular}{llrrrr}
+\toprule
+\multicolumn{6}{l}{\emph{(a) $d=2$: microergodic $\phi$ (truth $1$); fixed-range MLE uses the same wrong $\alpha_b$; 500 replicates}}\\
+$m$ & $n$ & ours: mean & ours: sd (finite-$N$) & MLE: mean & MLE: sd (asympt.)\\
+\midrule
+16 & 256 & 1.047 & 0.218 (0.214) & 1.058 & 0.093 (0.088)\\
+32 & 1024 & 1.022 & 0.104 (0.106) & 1.021 & 0.045 (0.044)\\
+48 & 2304 & 1.008 & 0.071 (0.070) & 1.008 & 0.030 (0.030)\\
+\midrule
+\multicolumn{6}{l}{\emph{(b) $d=5$: range $\alpha^2$; two-order quadratic variation (QV); 100 replicates}}\\
+$m$ & $\alpha^2$ & ours: mean & ours: sd & QV: mean & QV: sd\\
+\midrule
+8 & 16 & 9.5 & 233.7 & $-57$ & 18360\\
+8 & 64 & 49.6 & 49.6 & 494 & 3865\\
+12 & 16 & 0.6 & 40.9 & 16.3 & 199\\
+12 & 64 & 58.9 & 16.3 & 50.9 & 185\\
+\bottomrule
+\end{tabular}

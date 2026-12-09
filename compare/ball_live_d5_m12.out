@@ -1,0 +1,2 @@
+d=5 m=12 alpha^2= 16.0 n=248832 nfreq=7167 min-eig=-3.9e-03 | ours: mean    0.57 sd   40.92 skew -1.28 | QV(q=2,3): mean   16.26 sd  198.84 skew -0.74 | sd ratio ours/QV 0.21 | n=100 | 3.20s/rep
+d=5 m=12 alpha^2= 64.0 n=248832 nfreq=7167 min-eig=-1.1e-04 | ours: mean   58.90 sd   16.34 skew -1.28 | QV(q=2,3): mean   50.89 sd  185.45 skew -0.62 | sd ratio ours/QV 0.09 | n=100 | 2.96s/rep

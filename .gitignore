@@ -1,0 +1,5 @@
+reps/
+__pycache__/
+*.pyc
+tables/tables/
+tables/figures/

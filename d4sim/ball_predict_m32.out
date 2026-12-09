@@ -1,0 +1,15 @@
+m=32 nfreq=65988 basis grid in 0s
+m=32 alpha^2= 16.0 known   : predicted sd(alpha^2) =   16.05
+m=32 alpha^2= 16.0 unknown : predicted sd(alpha^2) =   30.94
+m=32 alpha^2= 64.0 known   : predicted sd(alpha^2) =   15.51
+m=32 alpha^2= 64.0 unknown : predicted sd(alpha^2) =   25.50
+
+N (=2 pi jmax)  corr(|k|^-2, log|k| | const)  variance inflation of mu1 = 1/(1-corr^2)
+          50   -0.920   6.53
+         101   -0.820   3.05
+         201   -0.715   2.04
+         402   -0.627   1.65
+         804   -0.560   1.46
+        6434   -0.437   1.24
+       62832   -0.365   1.15
+     6283185   -0.287   1.09
